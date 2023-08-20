@@ -15,3 +15,7 @@ Welcome to the journix wiki!
 - [flake.nix Reference](https://github.com/NixOS/nix/blob/master/src/nix/flake.md)
 - [Nix Flakes Original Proposal - TWEAG RFC0049 flakes.md](https://github.com/tweag/rfcs/blob/flakes/rfcs/0049-flakes.md)
 - [numtide / flake-utils](https://github.com/numtide/flake-utils)
+
+## Learn Derivations
+**Tutorials**
+1. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
