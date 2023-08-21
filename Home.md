@@ -19,3 +19,7 @@ Welcome to the journix wiki!
 ## Learn Derivations
 **Tutorials**
 1. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
+[nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
+
+## Create Packages
+1. [Nixpkgs/Create and debug packages](https://nixos.wiki/wiki/Nixpkgs/Create_and_debug_packages) 
