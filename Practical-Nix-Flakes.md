@@ -1,4 +1,5 @@
 **Source:** [Practical Nix Flakes](https://serokell.io/blog/practical-nix-flakes)   
+**Wiki:** [Practical Nix Flakes](https://github.com/ianacaburian/journix/wiki/Practical-Nix-Flakes)
 
 ## What is Nix?
 
