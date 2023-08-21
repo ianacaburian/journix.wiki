@@ -18,8 +18,18 @@ Welcome to the journix wiki!
 
 ## Learn Derivations
 **Tutorials**
-1. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
-[nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
+1. [Our First Derivation](https://nixos.org/guides/nix-pills/our-first-derivation)
+2. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
+3. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
+3. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
+4. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
+
+
+**References**
+- [Derivations](https://nixos.org/manual/nix/stable/language/derivations.html)
+- [`stdenv.mkDerivation` Source](https://github.com/NixOS/nixpkgs/blob/master/pkgs/stdenv/generic/make-derivation.nix)
+- [Example: hello/default.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/hello/default.nix)
 
 ## Create Packages
+**Tutorials**
 1. [Nixpkgs/Create and debug packages](https://nixos.wiki/wiki/Nixpkgs/Create_and_debug_packages) 
