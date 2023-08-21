@@ -3,7 +3,7 @@ Welcome to the journix wiki!
 ## 1. Learn Flakes
 **Tutorials**
 1. [Nix Flakes: first steps](https://blog.kubukoz.com/flakes-first-steps/)
-2. [Practical Nix Flakes](https://serokell.io/blog/practical-nix-flakes](https://github.com/ianacaburian/journix/wiki/Practical-Nix-Flakes)
+2. [Practical Nix Flakes](https://github.com/ianacaburian/journix/wiki/Practical-Nix-Flakes)
 3. [NIX FLAKES, PART 1: AN INTRODUCTION AND TUTORIAL](https://www.tweag.io/blog/2020-05-25-flakes/)
 4. [Nix Flakes by Example, Part 1](https://www.breakds.org/post/flake-part-1-packaging/)
 5. [Nix Flakes in Production: What, Why and How](https://www.youtube.com/watch?v=o1Y7rWrPEO8)
