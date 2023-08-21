@@ -1,5 +1,6 @@
 Welcome to the journix wiki!
 
+## 0. Setup Nix
 ## 1. Learn Flakes
 **Tutorials**
 1. [Nix Flakes: first steps](https://blog.kubukoz.com/flakes-first-steps/)
