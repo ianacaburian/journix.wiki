@@ -2,7 +2,7 @@
 - Build time dependencies such as juce requires Apple SDK.
 
 ## How?
-- Adding `darwin.xcode_14_1` from nixpkgs produces the following message.
+- Adding `darwin.xcode_14_1` from nixpkgs produces the following message that advises how to add Xcode to the nix store.
 ```
 warning: The interpretation of store paths arguments ending in `.drv` recently changed. If this command is now failing try again with '/nix/store/jnzh8v3icls1yxjiviv2wngngx4d48jm-Xcode.app.drv^*'
 
