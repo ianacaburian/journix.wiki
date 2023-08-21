@@ -3,7 +3,7 @@ Welcome to the journix wiki!
 ## 0. Setup Nix
 1. [Get Nix running on your system (recommended for macOS)](https://zero-to-nix.com/start/install)    
 2. [Uninstall Nix (for installations via the Determinate Systems installer)](https://zero-to-nix.com/start/uninstall)   
-3. [Add Xcode to nix store](https://github.com/ianacaburian/journix/wiki/Add-Xcode-to-nix-store)
+3. [Add Xcode to the nix store](https://github.com/ianacaburian/journix/wiki/Add-Xcode-to-nix-store)
 
 ## 1. Learn Flakes
 **Tutorials**
