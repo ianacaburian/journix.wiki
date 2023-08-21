@@ -18,12 +18,13 @@ Welcome to the journix wiki!
 
 ## 2. Learn Derivations
 **Tutorials**
-1. [Nix Derivation Basics](https://scrive.github.io/nix-workshop/04-derivations/01-derivation-basics.html)
-1. [Our First Derivation](https://nixos.org/guides/nix-pills/our-first-derivation)
-2. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
-3. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
-3. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
-4. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
+1. [Derivations](https://nix.dev/tutorials/first-steps/nix-language#derivations)
+2. [Our First Derivation](https://nixos.org/guides/nix-pills/our-first-derivation)
+3. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
+4. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
+5. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
+6. [A flake with mkDerivation](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-10#a-flake-with-mkderivation)
+7. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
 
 
 **References**
