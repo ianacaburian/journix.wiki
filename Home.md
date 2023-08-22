@@ -30,7 +30,7 @@ Welcome to the journix wiki!
 
 **Tutorials**
 1. [Our First Derivation](https://github.com/ianacaburian/journix/wiki/2.1-Our-First-Derivation)
-2. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
+2. [Working Derivation](https://github.com/ianacaburian/journix/wiki/2.2-Working-Derivation)
 3. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
 4. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
 5. [A flake with mkDerivation](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-10#a-flake-with-mkderivation)
