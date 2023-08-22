@@ -24,7 +24,7 @@ Welcome to the journix wiki!
 ## 2. Learn Derivations
 **Tutorials**
 1. [Derivations](https://nix.dev/tutorials/first-steps/nix-language#derivations)
-2. [Our First Derivation](https://nixos.org/guides/nix-pills/our-first-derivation)
+2. [Our First Derivation](https://github.com/ianacaburian/journix/wiki/Our-First-Derivation)
 3. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
 4. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
 5. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
