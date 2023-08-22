@@ -11,7 +11,7 @@ Welcome to the journix wiki!
 - [Nix Flakes in Production: What, Why and How](https://www.youtube.com/watch?v=o1Y7rWrPEO8)
 
 **Tutorials**
-1. [Practical Nix Flakes](https://github.com/ianacaburian/journix/wiki/Practical-Nix-Flakes)
+1. [Practical Nix Flakes](https://github.com/ianacaburian/journix/wiki/1.1-Practical-Nix-Flakes)
 2. [NIX FLAKES, PART 1: AN INTRODUCTION AND TUTORIAL](https://www.tweag.io/blog/2020-05-25-flakes/)
 3. [Nix Flakes by Example, Part 1](https://www.breakds.org/post/flake-part-1-packaging/)
 4. [Nix flakes, and how to convert to them](https://garnix.io/blog/converting-to-flakes)
@@ -29,7 +29,7 @@ Welcome to the journix wiki!
 - [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
 
 **Tutorials**
-1. [Our First Derivation](https://github.com/ianacaburian/journix/wiki/Our-First-Derivation)
+1. [Our First Derivation](https://github.com/ianacaburian/journix/wiki/2.1-Our-First-Derivation)
 2. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
 3. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
 4. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
