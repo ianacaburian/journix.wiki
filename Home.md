@@ -41,6 +41,8 @@ Welcome to the journix wiki!
 - [Example: hello/default.nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/hello/default.nix)
 
 ## 3. Create Packages
+** Introduction**
+- [Nixpkgs/Create and debug packages](https://nixos.wiki/wiki/Nixpkgs/Create_and_debug_packages)
+
 **Tutorials**
 1. [Packaging Existing Software With Nix](https://nix.dev/tutorials/learning-journey/packaging-existing-software)
-2. [Nixpkgs/Create and debug packages](https://nixos.wiki/wiki/Nixpkgs/Create_and_debug_packages)
