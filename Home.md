@@ -6,14 +6,16 @@ Welcome to the journix wiki!
 3. [Add Xcode to the nix store](https://github.com/ianacaburian/journix/wiki/Add-Xcode-to-nix-store)
 
 ## 1. Learn Flakes
+**Introduction**
+- [Nix Flakes: first steps](https://blog.kubukoz.com/flakes-first-steps/)
+- [Nix Flakes in Production: What, Why and How](https://www.youtube.com/watch?v=o1Y7rWrPEO8)
+
 **Tutorials**
-1. [Nix Flakes: first steps](https://blog.kubukoz.com/flakes-first-steps/)
-2. [Practical Nix Flakes](https://github.com/ianacaburian/journix/wiki/Practical-Nix-Flakes)
-3. [NIX FLAKES, PART 1: AN INTRODUCTION AND TUTORIAL](https://www.tweag.io/blog/2020-05-25-flakes/)
-4. [Nix Flakes by Example, Part 1](https://www.breakds.org/post/flake-part-1-packaging/)
-5. [Nix Flakes in Production: What, Why and How](https://www.youtube.com/watch?v=o1Y7rWrPEO8)
-6. [Nix flakes, and how to convert to them](https://garnix.io/blog/converting-to-flakes)
-7. [Nix Based C++ Workflow From Scratch](https://www.breakds.org/post/nix-based-c++-workflow/)
+1. [Practical Nix Flakes](https://github.com/ianacaburian/journix/wiki/Practical-Nix-Flakes)
+2. [NIX FLAKES, PART 1: AN INTRODUCTION AND TUTORIAL](https://www.tweag.io/blog/2020-05-25-flakes/)
+3. [Nix Flakes by Example, Part 1](https://www.breakds.org/post/flake-part-1-packaging/)
+4. [Nix flakes, and how to convert to them](https://garnix.io/blog/converting-to-flakes)
+5. [Nix Based C++ Workflow From Scratch](https://www.breakds.org/post/nix-based-c++-workflow/)
 
 **References**
 - [`nix flake` Reference](https://nixos.org/manual/nix/unstable/command-ref/new-cli/nix3-flake.html)
@@ -22,15 +24,16 @@ Welcome to the journix wiki!
 - [numtide / flake-utils](https://github.com/numtide/flake-utils)
 
 ## 2. Learn Derivations
-**Tutorials**
-1. [Derivations](https://nix.dev/tutorials/first-steps/nix-language#derivations)
-2. [Our First Derivation](https://github.com/ianacaburian/journix/wiki/Our-First-Derivation)
-3. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
-4. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
-5. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
-6. [A flake with mkDerivation](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-10#a-flake-with-mkderivation)
-7. [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
+**Introduction**
+- [Derivations](https://nix.dev/tutorials/first-steps/nix-language#derivations)
+- [How to Write a Nix Derivation](https://www.youtube.com/watch?v=bbW6kgB5F2M)
 
+**Tutorials**
+1. [Our First Derivation](https://github.com/ianacaburian/journix/wiki/Our-First-Derivation)
+2. [Working Derivation](https://nixos.org/guides/nix-pills/working-derivation)
+3. [Declarative App Builds and Environments: How to create Nix Derivations](https://lambdablob.com/posts/program-declarative-nix-package-derivations/)
+4. [nix derivations](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-9#nix-derivations)
+5. [A flake with mkDerivation](https://fasterthanli.me/series/building-a-rust-service-with-nix/part-10#a-flake-with-mkderivation)
 
 **References**
 - [Nix Derivations Reference](https://nixos.org/manual/nix/stable/language/derivations.html)
