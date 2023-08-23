@@ -45,4 +45,4 @@ Welcome to the journix wiki!
 - [Nixpkgs/Create and debug packages](https://nixos.wiki/wiki/Nixpkgs/Create_and_debug_packages)
 
 **Tutorials**
-1. [Packaging Existing Software With Nix](https://nix.dev/tutorials/learning-journey/packaging-existing-software)
+1. [Packaging Existing Software With Nix](https://github.com/ianacaburian/journix/wiki/3.1-Packaging-Existing-Software-With-Nix)
