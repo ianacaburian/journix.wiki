@@ -46,3 +46,4 @@ Welcome to the journix wiki!
 
 **Tutorials**
 1. [Packaging Existing Software With Nix](https://github.com/ianacaburian/journix/wiki/3.1-Packaging-Existing-Software-With-Nix)
+2. [Nixing Juce](https://github.com/ianacaburian/journix/wiki/3.2-Nixing-Juce)
