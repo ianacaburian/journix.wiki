@@ -1,5 +1,5 @@
 ## Issue: CMake configuration with Xcode generator
-**juce-flakes/flake.nix**
+**Source: juce-flakes/flake.nix**
 ```
 {
   description = "juce flake";
