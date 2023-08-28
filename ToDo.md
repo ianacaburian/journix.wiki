@@ -1,4 +1,7 @@
-## Problem: CMake configuration with Xcode generator
+## Issue: CMake configuration with Xcode generator
+**Environment**
+- Working in "juce-flakes" dir with "juce-flakes/flake.nix" file.
+- Ran following in `nix develop` shell.
 - CMake configuration with default generator works fine:
 ```
 (nix:pg-shell-env) Ians-iMac:juce-flakes iancaburian$ cmake -B builds
@@ -7,6 +10,8 @@ CPP: /Users/iancaburian/repos/journix/juce-flakes/result/Build/CMake
 -- Generating done
 -- Build files have been written to: /Users/iancaburian/repos/journix/juce-flakes/builds
 ```
+
+**Problem**
 - CMake configuration with Xcode generator does not work:
 ```
 (nix:pg-shell-env) Ians-iMac:juce-flakes iancaburian$ cmake -G Xcode -B builds
